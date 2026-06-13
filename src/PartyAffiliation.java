@@ -17,7 +17,6 @@ public class PartyAffiliation {
         // Read user choice
         choice = in.nextLine();
 
-
         // Processing user input
         if (choice.equalsIgnoreCase("D")) {
             System.out.println("You get a Democratic Donkey.");
